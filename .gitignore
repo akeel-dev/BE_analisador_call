@@ -1,0 +1,13 @@
+# Dados das calls (vídeos de clientes: nunca versionar)
+dados/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+api/.env
+
+# Web
+web/node_modules/
+web/dist/

@@ -1,0 +1,1583 @@
+{
+ "segmentos": [
+  {
+   "id": 0,
+   "inicio": 1.0,
+   "fim": 7.15,
+   "falante": "ALUNO",
+   "texto": "Oi Carlos, tudo bem? Aqui é a Marina, da Agenda Bela. Obrigada por separar esse tempo.",
+   "palavras": [
+    {
+     "p": "Oi",
+     "inicio": 1.0,
+     "fim": 1.33
+    },
+    {
+     "p": "Carlos,",
+     "inicio": 1.38,
+     "fim": 1.72
+    },
+    {
+     "p": "tudo",
+     "inicio": 1.77,
+     "fim": 2.1
+    },
+    {
+     "p": "bem?",
+     "inicio": 2.15,
+     "fim": 2.49
+    },
+    {
+     "p": "Aqui",
+     "inicio": 2.54,
+     "fim": 2.87
+    },
+    {
+     "p": "é",
+     "inicio": 2.92,
+     "fim": 3.26
+    },
+    {
+     "p": "a",
+     "inicio": 3.31,
+     "fim": 3.64
+    },
+    {
+     "p": "Marina,",
+     "inicio": 3.69,
+     "fim": 4.03
+    },
+    {
+     "p": "da",
+     "inicio": 4.08,
+     "fim": 4.41
+    },
+    {
+     "p": "Agenda",
+     "inicio": 4.46,
+     "fim": 4.8
+    },
+    {
+     "p": "Bela.",
+     "inicio": 4.85,
+     "fim": 5.18
+    },
+    {
+     "p": "Obrigada",
+     "inicio": 5.23,
+     "fim": 5.57
+    },
+    {
+     "p": "por",
+     "inicio": 5.62,
+     "fim": 5.95
+    },
+    {
+     "p": "separar",
+     "inicio": 6.0,
+     "fim": 6.33
+    },
+    {
+     "p": "esse",
+     "inicio": 6.38,
+     "fim": 6.72
+    },
+    {
+     "p": "tempo.",
+     "inicio": 6.77,
+     "fim": 7.1
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "inicio": 7.75,
+   "fim": 10.06,
+   "falante": "CLIENTE",
+   "texto": "Oi Marina, tudo certo. Pode falar.",
+   "palavras": [
+    {
+     "p": "Oi",
+     "inicio": 7.75,
+     "fim": 8.08
+    },
+    {
+     "p": "Marina,",
+     "inicio": 8.13,
+     "fim": 8.47
+    },
+    {
+     "p": "tudo",
+     "inicio": 8.52,
+     "fim": 8.85
+    },
+    {
+     "p": "certo.",
+     "inicio": 8.9,
+     "fim": 9.24
+    },
+    {
+     "p": "Pode",
+     "inicio": 9.29,
+     "fim": 9.62
+    },
+    {
+     "p": "falar.",
+     "inicio": 9.67,
+     "fim": 10.01
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "inicio": 10.66,
+   "fim": 21.04,
+   "falante": "ALUNO",
+   "texto": "A ideia hoje é entender como funciona a agenda da sua clínica e ver se faz sentido a gente trabalhar junto. Leva uns quinze minutos, tudo bem?",
+   "palavras": [
+    {
+     "p": "A",
+     "inicio": 10.66,
+     "fim": 10.99
+    },
+    {
+     "p": "ideia",
+     "inicio": 11.04,
+     "fim": 11.38
+    },
+    {
+     "p": "hoje",
+     "inicio": 11.43,
+     "fim": 11.76
+    },
+    {
+     "p": "é",
+     "inicio": 11.81,
+     "fim": 12.15
+    },
+    {
+     "p": "entender",
+     "inicio": 12.2,
+     "fim": 12.53
+    },
+    {
+     "p": "como",
+     "inicio": 12.58,
+     "fim": 12.92
+    },
+    {
+     "p": "funciona",
+     "inicio": 12.97,
+     "fim": 13.3
+    },
+    {
+     "p": "a",
+     "inicio": 13.35,
+     "fim": 13.69
+    },
+    {
+     "p": "agenda",
+     "inicio": 13.74,
+     "fim": 14.07
+    },
+    {
+     "p": "da",
+     "inicio": 14.12,
+     "fim": 14.46
+    },
+    {
+     "p": "sua",
+     "inicio": 14.51,
+     "fim": 14.84
+    },
+    {
+     "p": "clínica",
+     "inicio": 14.89,
+     "fim": 15.23
+    },
+    {
+     "p": "e",
+     "inicio": 15.28,
+     "fim": 15.61
+    },
+    {
+     "p": "ver",
+     "inicio": 15.66,
+     "fim": 15.99
+    },
+    {
+     "p": "se",
+     "inicio": 16.04,
+     "fim": 16.38
+    },
+    {
+     "p": "faz",
+     "inicio": 16.43,
+     "fim": 16.76
+    },
+    {
+     "p": "sentido",
+     "inicio": 16.81,
+     "fim": 17.15
+    },
+    {
+     "p": "a",
+     "inicio": 17.2,
+     "fim": 17.53
+    },
+    {
+     "p": "gente",
+     "inicio": 17.58,
+     "fim": 17.92
+    },
+    {
+     "p": "trabalhar",
+     "inicio": 17.97,
+     "fim": 18.3
+    },
+    {
+     "p": "junto.",
+     "inicio": 18.35,
+     "fim": 18.69
+    },
+    {
+     "p": "Leva",
+     "inicio": 18.74,
+     "fim": 19.07
+    },
+    {
+     "p": "uns",
+     "inicio": 19.12,
+     "fim": 19.46
+    },
+    {
+     "p": "quinze",
+     "inicio": 19.51,
+     "fim": 19.84
+    },
+    {
+     "p": "minutos,",
+     "inicio": 19.89,
+     "fim": 20.23
+    },
+    {
+     "p": "tudo",
+     "inicio": 20.28,
+     "fim": 20.61
+    },
+    {
+     "p": "bem?",
+     "inicio": 20.66,
+     "fim": 20.99
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "inicio": 21.64,
+   "fim": 23.95,
+   "falante": "CLIENTE",
+   "texto": "Tudo bem, tenho uns vinte minutos.",
+   "palavras": [
+    {
+     "p": "Tudo",
+     "inicio": 21.64,
+     "fim": 21.97
+    },
+    {
+     "p": "bem,",
+     "inicio": 22.02,
+     "fim": 22.36
+    },
+    {
+     "p": "tenho",
+     "inicio": 22.41,
+     "fim": 22.74
+    },
+    {
+     "p": "uns",
+     "inicio": 22.79,
+     "fim": 23.13
+    },
+    {
+     "p": "vinte",
+     "inicio": 23.18,
+     "fim": 23.51
+    },
+    {
+     "p": "minutos.",
+     "inicio": 23.56,
+     "fim": 23.9
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "inicio": 24.55,
+   "fim": 27.24,
+   "falante": "ALUNO",
+   "texto": "Ótimo. Hoje vocês marcam os horários como?",
+   "palavras": [
+    {
+     "p": "Ótimo.",
+     "inicio": 24.55,
+     "fim": 24.88
+    },
+    {
+     "p": "Hoje",
+     "inicio": 24.93,
+     "fim": 25.27
+    },
+    {
+     "p": "vocês",
+     "inicio": 25.32,
+     "fim": 25.65
+    },
+    {
+     "p": "marcam",
+     "inicio": 25.7,
+     "fim": 26.04
+    },
+    {
+     "p": "os",
+     "inicio": 26.09,
+     "fim": 26.42
+    },
+    {
+     "p": "horários",
+     "inicio": 26.47,
+     "fim": 26.81
+    },
+    {
+     "p": "como?",
+     "inicio": 26.86,
+     "fim": 27.19
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "inicio": 27.84,
+   "fim": 35.15,
+   "falante": "CLIENTE",
+   "texto": "A recepcionista marca pelo WhatsApp e anota numa planilha. Às vezes dá confusão, marca duas clientes no mesmo horário.",
+   "palavras": [
+    {
+     "p": "A",
+     "inicio": 27.84,
+     "fim": 28.17
+    },
+    {
+     "p": "recepcionista",
+     "inicio": 28.22,
+     "fim": 28.56
+    },
+    {
+     "p": "marca",
+     "inicio": 28.61,
+     "fim": 28.94
+    },
+    {
+     "p": "pelo",
+     "inicio": 28.99,
+     "fim": 29.33
+    },
+    {
+     "p": "WhatsApp",
+     "inicio": 29.38,
+     "fim": 29.71
+    },
+    {
+     "p": "e",
+     "inicio": 29.76,
+     "fim": 30.1
+    },
+    {
+     "p": "anota",
+     "inicio": 30.15,
+     "fim": 30.48
+    },
+    {
+     "p": "numa",
+     "inicio": 30.53,
+     "fim": 30.87
+    },
+    {
+     "p": "planilha.",
+     "inicio": 30.92,
+     "fim": 31.25
+    },
+    {
+     "p": "Às",
+     "inicio": 31.3,
+     "fim": 31.64
+    },
+    {
+     "p": "vezes",
+     "inicio": 31.69,
+     "fim": 32.02
+    },
+    {
+     "p": "dá",
+     "inicio": 32.07,
+     "fim": 32.41
+    },
+    {
+     "p": "confusão,",
+     "inicio": 32.46,
+     "fim": 32.79
+    },
+    {
+     "p": "marca",
+     "inicio": 32.84,
+     "fim": 33.17
+    },
+    {
+     "p": "duas",
+     "inicio": 33.22,
+     "fim": 33.56
+    },
+    {
+     "p": "clientes",
+     "inicio": 33.61,
+     "fim": 33.94
+    },
+    {
+     "p": "no",
+     "inicio": 33.99,
+     "fim": 34.33
+    },
+    {
+     "p": "mesmo",
+     "inicio": 34.38,
+     "fim": 34.71
+    },
+    {
+     "p": "horário.",
+     "inicio": 34.76,
+     "fim": 35.1
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "inicio": 35.75,
+   "fim": 44.6,
+   "falante": "ALUNO",
+   "texto": "Entendi. Então, o nosso produto faz exatamente isso, ele organiza toda a agenda num lugar só e a cliente marca sozinha pelo link.",
+   "palavras": [
+    {
+     "p": "Entendi.",
+     "inicio": 35.75,
+     "fim": 36.08
+    },
+    {
+     "p": "Então,",
+     "inicio": 36.13,
+     "fim": 36.47
+    },
+    {
+     "p": "o",
+     "inicio": 36.52,
+     "fim": 36.85
+    },
+    {
+     "p": "nosso",
+     "inicio": 36.9,
+     "fim": 37.24
+    },
+    {
+     "p": "produto",
+     "inicio": 37.29,
+     "fim": 37.62
+    },
+    {
+     "p": "faz",
+     "inicio": 37.67,
+     "fim": 38.01
+    },
+    {
+     "p": "exatamente",
+     "inicio": 38.06,
+     "fim": 38.39
+    },
+    {
+     "p": "isso,",
+     "inicio": 38.44,
+     "fim": 38.78
+    },
+    {
+     "p": "ele",
+     "inicio": 38.83,
+     "fim": 39.16
+    },
+    {
+     "p": "organiza",
+     "inicio": 39.21,
+     "fim": 39.55
+    },
+    {
+     "p": "toda",
+     "inicio": 39.6,
+     "fim": 39.93
+    },
+    {
+     "p": "a",
+     "inicio": 39.98,
+     "fim": 40.32
+    },
+    {
+     "p": "agenda",
+     "inicio": 40.37,
+     "fim": 40.7
+    },
+    {
+     "p": "num",
+     "inicio": 40.75,
+     "fim": 41.08
+    },
+    {
+     "p": "lugar",
+     "inicio": 41.13,
+     "fim": 41.47
+    },
+    {
+     "p": "só",
+     "inicio": 41.52,
+     "fim": 41.85
+    },
+    {
+     "p": "e",
+     "inicio": 41.9,
+     "fim": 42.24
+    },
+    {
+     "p": "a",
+     "inicio": 42.29,
+     "fim": 42.62
+    },
+    {
+     "p": "cliente",
+     "inicio": 42.67,
+     "fim": 43.01
+    },
+    {
+     "p": "marca",
+     "inicio": 43.06,
+     "fim": 43.39
+    },
+    {
+     "p": "sozinha",
+     "inicio": 43.44,
+     "fim": 43.78
+    },
+    {
+     "p": "pelo",
+     "inicio": 43.83,
+     "fim": 44.16
+    },
+    {
+     "p": "link.",
+     "inicio": 44.21,
+     "fim": 44.55
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "inicio": 45.2,
+   "fim": 45.97,
+   "falante": "CLIENTE",
+   "texto": "Hum, interessante.",
+   "palavras": [
+    {
+     "p": "Hum,",
+     "inicio": 45.2,
+     "fim": 45.53
+    },
+    {
+     "p": "interessante.",
+     "inicio": 45.58,
+     "fim": 45.92
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "inicio": 46.57,
+   "fim": 60.42,
+   "falante": "ALUNO",
+   "texto": "Ele tem lembrete automático por WhatsApp, tem confirmação de presença, tem relatório de faturamento por profissional, tem controle de pacotes, tem integração com o Instagram e ainda tem um painel com todos os indicadores da clínica.",
+   "palavras": [
+    {
+     "p": "Ele",
+     "inicio": 46.57,
+     "fim": 46.9
+    },
+    {
+     "p": "tem",
+     "inicio": 46.95,
+     "fim": 47.29
+    },
+    {
+     "p": "lembrete",
+     "inicio": 47.34,
+     "fim": 47.67
+    },
+    {
+     "p": "automático",
+     "inicio": 47.72,
+     "fim": 48.06
+    },
+    {
+     "p": "por",
+     "inicio": 48.11,
+     "fim": 48.44
+    },
+    {
+     "p": "WhatsApp,",
+     "inicio": 48.49,
+     "fim": 48.83
+    },
+    {
+     "p": "tem",
+     "inicio": 48.88,
+     "fim": 49.21
+    },
+    {
+     "p": "confirmação",
+     "inicio": 49.26,
+     "fim": 49.6
+    },
+    {
+     "p": "de",
+     "inicio": 49.65,
+     "fim": 49.98
+    },
+    {
+     "p": "presença,",
+     "inicio": 50.03,
+     "fim": 50.37
+    },
+    {
+     "p": "tem",
+     "inicio": 50.42,
+     "fim": 50.75
+    },
+    {
+     "p": "relatório",
+     "inicio": 50.8,
+     "fim": 51.14
+    },
+    {
+     "p": "de",
+     "inicio": 51.19,
+     "fim": 51.52
+    },
+    {
+     "p": "faturamento",
+     "inicio": 51.57,
+     "fim": 51.9
+    },
+    {
+     "p": "por",
+     "inicio": 51.95,
+     "fim": 52.29
+    },
+    {
+     "p": "profissional,",
+     "inicio": 52.34,
+     "fim": 52.67
+    },
+    {
+     "p": "tem",
+     "inicio": 52.72,
+     "fim": 53.06
+    },
+    {
+     "p": "controle",
+     "inicio": 53.11,
+     "fim": 53.44
+    },
+    {
+     "p": "de",
+     "inicio": 53.49,
+     "fim": 53.83
+    },
+    {
+     "p": "pacotes,",
+     "inicio": 53.88,
+     "fim": 54.21
+    },
+    {
+     "p": "tem",
+     "inicio": 54.26,
+     "fim": 54.6
+    },
+    {
+     "p": "integração",
+     "inicio": 54.65,
+     "fim": 54.98
+    },
+    {
+     "p": "com",
+     "inicio": 55.03,
+     "fim": 55.37
+    },
+    {
+     "p": "o",
+     "inicio": 55.42,
+     "fim": 55.75
+    },
+    {
+     "p": "Instagram",
+     "inicio": 55.8,
+     "fim": 56.14
+    },
+    {
+     "p": "e",
+     "inicio": 56.19,
+     "fim": 56.52
+    },
+    {
+     "p": "ainda",
+     "inicio": 56.57,
+     "fim": 56.9
+    },
+    {
+     "p": "tem",
+     "inicio": 56.95,
+     "fim": 57.29
+    },
+    {
+     "p": "um",
+     "inicio": 57.34,
+     "fim": 57.67
+    },
+    {
+     "p": "painel",
+     "inicio": 57.72,
+     "fim": 58.06
+    },
+    {
+     "p": "com",
+     "inicio": 58.11,
+     "fim": 58.44
+    },
+    {
+     "p": "todos",
+     "inicio": 58.49,
+     "fim": 58.83
+    },
+    {
+     "p": "os",
+     "inicio": 58.88,
+     "fim": 59.21
+    },
+    {
+     "p": "indicadores",
+     "inicio": 59.26,
+     "fim": 59.6
+    },
+    {
+     "p": "da",
+     "inicio": 59.65,
+     "fim": 59.98
+    },
+    {
+     "p": "clínica.",
+     "inicio": 60.03,
+     "fim": 60.37
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "inicio": 61.02,
+   "fim": 64.48,
+   "falante": "CLIENTE",
+   "texto": "E a recepcionista ia continuar precisando fazer alguma coisa?",
+   "palavras": [
+    {
+     "p": "E",
+     "inicio": 61.02,
+     "fim": 61.35
+    },
+    {
+     "p": "a",
+     "inicio": 61.4,
+     "fim": 61.74
+    },
+    {
+     "p": "recepcionista",
+     "inicio": 61.79,
+     "fim": 62.12
+    },
+    {
+     "p": "ia",
+     "inicio": 62.17,
+     "fim": 62.51
+    },
+    {
+     "p": "continuar",
+     "inicio": 62.56,
+     "fim": 62.89
+    },
+    {
+     "p": "precisando",
+     "inicio": 62.94,
+     "fim": 63.28
+    },
+    {
+     "p": "fazer",
+     "inicio": 63.33,
+     "fim": 63.66
+    },
+    {
+     "p": "alguma",
+     "inicio": 63.71,
+     "fim": 64.05
+    },
+    {
+     "p": "coisa?",
+     "inicio": 64.1,
+     "fim": 64.43
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "inicio": 65.08,
+   "fim": 74.31,
+   "falante": "ALUNO",
+   "texto": "Ela só confere a agenda do dia. O resto o sistema faz sozinho. A gente também tem suporte por chat de segunda a sábado.",
+   "palavras": [
+    {
+     "p": "Ela",
+     "inicio": 65.08,
+     "fim": 65.41
+    },
+    {
+     "p": "só",
+     "inicio": 65.46,
+     "fim": 65.8
+    },
+    {
+     "p": "confere",
+     "inicio": 65.85,
+     "fim": 66.18
+    },
+    {
+     "p": "a",
+     "inicio": 66.23,
+     "fim": 66.57
+    },
+    {
+     "p": "agenda",
+     "inicio": 66.62,
+     "fim": 66.95
+    },
+    {
+     "p": "do",
+     "inicio": 67.0,
+     "fim": 67.34
+    },
+    {
+     "p": "dia.",
+     "inicio": 67.39,
+     "fim": 67.72
+    },
+    {
+     "p": "O",
+     "inicio": 67.77,
+     "fim": 68.11
+    },
+    {
+     "p": "resto",
+     "inicio": 68.16,
+     "fim": 68.49
+    },
+    {
+     "p": "o",
+     "inicio": 68.54,
+     "fim": 68.88
+    },
+    {
+     "p": "sistema",
+     "inicio": 68.93,
+     "fim": 69.26
+    },
+    {
+     "p": "faz",
+     "inicio": 69.31,
+     "fim": 69.65
+    },
+    {
+     "p": "sozinho.",
+     "inicio": 69.7,
+     "fim": 70.03
+    },
+    {
+     "p": "A",
+     "inicio": 70.08,
+     "fim": 70.41
+    },
+    {
+     "p": "gente",
+     "inicio": 70.46,
+     "fim": 70.8
+    },
+    {
+     "p": "também",
+     "inicio": 70.85,
+     "fim": 71.18
+    },
+    {
+     "p": "tem",
+     "inicio": 71.23,
+     "fim": 71.57
+    },
+    {
+     "p": "suporte",
+     "inicio": 71.62,
+     "fim": 71.95
+    },
+    {
+     "p": "por",
+     "inicio": 72.0,
+     "fim": 72.34
+    },
+    {
+     "p": "chat",
+     "inicio": 72.39,
+     "fim": 72.72
+    },
+    {
+     "p": "de",
+     "inicio": 72.77,
+     "fim": 73.11
+    },
+    {
+     "p": "segunda",
+     "inicio": 73.16,
+     "fim": 73.49
+    },
+    {
+     "p": "a",
+     "inicio": 73.54,
+     "fim": 73.88
+    },
+    {
+     "p": "sábado.",
+     "inicio": 73.93,
+     "fim": 74.26
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "inicio": 74.91,
+   "fim": 76.45,
+   "falante": "CLIENTE",
+   "texto": "Entendi. E quanto custa?",
+   "palavras": [
+    {
+     "p": "Entendi.",
+     "inicio": 74.91,
+     "fim": 75.24
+    },
+    {
+     "p": "E",
+     "inicio": 75.29,
+     "fim": 75.63
+    },
+    {
+     "p": "quanto",
+     "inicio": 75.68,
+     "fim": 76.01
+    },
+    {
+     "p": "custa?",
+     "inicio": 76.06,
+     "fim": 76.4
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "inicio": 77.05,
+   "fim": 83.2,
+   "falante": "ALUNO",
+   "texto": "O plano da clínica com até cinco profissionais sai por quatrocentos e noventa reais por mês.",
+   "palavras": [
+    {
+     "p": "O",
+     "inicio": 77.05,
+     "fim": 77.38
+    },
+    {
+     "p": "plano",
+     "inicio": 77.43,
+     "fim": 77.77
+    },
+    {
+     "p": "da",
+     "inicio": 77.82,
+     "fim": 78.15
+    },
+    {
+     "p": "clínica",
+     "inicio": 78.2,
+     "fim": 78.54
+    },
+    {
+     "p": "com",
+     "inicio": 78.59,
+     "fim": 78.92
+    },
+    {
+     "p": "até",
+     "inicio": 78.97,
+     "fim": 79.31
+    },
+    {
+     "p": "cinco",
+     "inicio": 79.36,
+     "fim": 79.69
+    },
+    {
+     "p": "profissionais",
+     "inicio": 79.74,
+     "fim": 80.08
+    },
+    {
+     "p": "sai",
+     "inicio": 80.13,
+     "fim": 80.46
+    },
+    {
+     "p": "por",
+     "inicio": 80.51,
+     "fim": 80.85
+    },
+    {
+     "p": "quatrocentos",
+     "inicio": 80.9,
+     "fim": 81.23
+    },
+    {
+     "p": "e",
+     "inicio": 81.28,
+     "fim": 81.62
+    },
+    {
+     "p": "noventa",
+     "inicio": 81.67,
+     "fim": 82.0
+    },
+    {
+     "p": "reais",
+     "inicio": 82.05,
+     "fim": 82.38
+    },
+    {
+     "p": "por",
+     "inicio": 82.43,
+     "fim": 82.77
+    },
+    {
+     "p": "mês.",
+     "inicio": 82.82,
+     "fim": 83.15
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "inicio": 83.8,
+   "fim": 87.65,
+   "falante": "CLIENTE",
+   "texto": "Achei caro. Hoje eu não pago nada pela planilha, né.",
+   "palavras": [
+    {
+     "p": "Achei",
+     "inicio": 83.8,
+     "fim": 84.13
+    },
+    {
+     "p": "caro.",
+     "inicio": 84.18,
+     "fim": 84.52
+    },
+    {
+     "p": "Hoje",
+     "inicio": 84.57,
+     "fim": 84.9
+    },
+    {
+     "p": "eu",
+     "inicio": 84.95,
+     "fim": 85.29
+    },
+    {
+     "p": "não",
+     "inicio": 85.34,
+     "fim": 85.67
+    },
+    {
+     "p": "pago",
+     "inicio": 85.72,
+     "fim": 86.06
+    },
+    {
+     "p": "nada",
+     "inicio": 86.11,
+     "fim": 86.44
+    },
+    {
+     "p": "pela",
+     "inicio": 86.49,
+     "fim": 86.83
+    },
+    {
+     "p": "planilha,",
+     "inicio": 86.88,
+     "fim": 87.21
+    },
+    {
+     "p": "né.",
+     "inicio": 87.26,
+     "fim": 87.6
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "inicio": 88.25,
+   "fim": 96.71,
+   "falante": "ALUNO",
+   "texto": "Entendo. Mas olha, se você fechar essa semana eu consigo te dar um desconto de vinte por cento nos três primeiros meses.",
+   "palavras": [
+    {
+     "p": "Entendo.",
+     "inicio": 88.25,
+     "fim": 88.58
+    },
+    {
+     "p": "Mas",
+     "inicio": 88.63,
+     "fim": 88.97
+    },
+    {
+     "p": "olha,",
+     "inicio": 89.02,
+     "fim": 89.35
+    },
+    {
+     "p": "se",
+     "inicio": 89.4,
+     "fim": 89.74
+    },
+    {
+     "p": "você",
+     "inicio": 89.79,
+     "fim": 90.12
+    },
+    {
+     "p": "fechar",
+     "inicio": 90.17,
+     "fim": 90.51
+    },
+    {
+     "p": "essa",
+     "inicio": 90.56,
+     "fim": 90.89
+    },
+    {
+     "p": "semana",
+     "inicio": 90.94,
+     "fim": 91.28
+    },
+    {
+     "p": "eu",
+     "inicio": 91.33,
+     "fim": 91.66
+    },
+    {
+     "p": "consigo",
+     "inicio": 91.71,
+     "fim": 92.05
+    },
+    {
+     "p": "te",
+     "inicio": 92.1,
+     "fim": 92.43
+    },
+    {
+     "p": "dar",
+     "inicio": 92.48,
+     "fim": 92.82
+    },
+    {
+     "p": "um",
+     "inicio": 92.87,
+     "fim": 93.2
+    },
+    {
+     "p": "desconto",
+     "inicio": 93.25,
+     "fim": 93.58
+    },
+    {
+     "p": "de",
+     "inicio": 93.63,
+     "fim": 93.97
+    },
+    {
+     "p": "vinte",
+     "inicio": 94.02,
+     "fim": 94.35
+    },
+    {
+     "p": "por",
+     "inicio": 94.4,
+     "fim": 94.74
+    },
+    {
+     "p": "cento",
+     "inicio": 94.79,
+     "fim": 95.12
+    },
+    {
+     "p": "nos",
+     "inicio": 95.17,
+     "fim": 95.51
+    },
+    {
+     "p": "três",
+     "inicio": 95.56,
+     "fim": 95.89
+    },
+    {
+     "p": "primeiros",
+     "inicio": 95.94,
+     "fim": 96.28
+    },
+    {
+     "p": "meses.",
+     "inicio": 96.33,
+     "fim": 96.66
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "inicio": 97.31,
+   "fim": 101.16,
+   "falante": "CLIENTE",
+   "texto": "Pode ser, mas preciso ver com a minha sócia antes.",
+   "palavras": [
+    {
+     "p": "Pode",
+     "inicio": 97.31,
+     "fim": 97.64
+    },
+    {
+     "p": "ser,",
+     "inicio": 97.69,
+     "fim": 98.03
+    },
+    {
+     "p": "mas",
+     "inicio": 98.08,
+     "fim": 98.41
+    },
+    {
+     "p": "preciso",
+     "inicio": 98.46,
+     "fim": 98.8
+    },
+    {
+     "p": "ver",
+     "inicio": 98.85,
+     "fim": 99.18
+    },
+    {
+     "p": "com",
+     "inicio": 99.23,
+     "fim": 99.57
+    },
+    {
+     "p": "a",
+     "inicio": 99.62,
+     "fim": 99.95
+    },
+    {
+     "p": "minha",
+     "inicio": 100.0,
+     "fim": 100.34
+    },
+    {
+     "p": "sócia",
+     "inicio": 100.39,
+     "fim": 100.72
+    },
+    {
+     "p": "antes.",
+     "inicio": 100.77,
+     "fim": 101.11
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "inicio": 101.76,
+   "fim": 105.22,
+   "falante": "ALUNO",
+   "texto": "Claro, sem problema. Ela participa das decisões da clínica?",
+   "palavras": [
+    {
+     "p": "Claro,",
+     "inicio": 101.76,
+     "fim": 102.09
+    },
+    {
+     "p": "sem",
+     "inicio": 102.14,
+     "fim": 102.48
+    },
+    {
+     "p": "problema.",
+     "inicio": 102.53,
+     "fim": 102.86
+    },
+    {
+     "p": "Ela",
+     "inicio": 102.91,
+     "fim": 103.25
+    },
+    {
+     "p": "participa",
+     "inicio": 103.3,
+     "fim": 103.63
+    },
+    {
+     "p": "das",
+     "inicio": 103.68,
+     "fim": 104.02
+    },
+    {
+     "p": "decisões",
+     "inicio": 104.07,
+     "fim": 104.4
+    },
+    {
+     "p": "da",
+     "inicio": 104.45,
+     "fim": 104.79
+    },
+    {
+     "p": "clínica?",
+     "inicio": 104.84,
+     "fim": 105.17
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "inicio": 105.82,
+   "fim": 108.13,
+   "falante": "CLIENTE",
+   "texto": "Sim, a gente decide tudo junto.",
+   "palavras": [
+    {
+     "p": "Sim,",
+     "inicio": 105.82,
+     "fim": 106.15
+    },
+    {
+     "p": "a",
+     "inicio": 106.2,
+     "fim": 106.54
+    },
+    {
+     "p": "gente",
+     "inicio": 106.59,
+     "fim": 106.92
+    },
+    {
+     "p": "decide",
+     "inicio": 106.97,
+     "fim": 107.31
+    },
+    {
+     "p": "tudo",
+     "inicio": 107.36,
+     "fim": 107.69
+    },
+    {
+     "p": "junto.",
+     "inicio": 107.74,
+     "fim": 108.08
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "inicio": 108.73,
+   "fim": 114.5,
+   "falante": "ALUNO",
+   "texto": "Perfeito. Então pensa com calma, conversa com ela e qualquer coisa me chama no WhatsApp.",
+   "palavras": [
+    {
+     "p": "Perfeito.",
+     "inicio": 108.73,
+     "fim": 109.06
+    },
+    {
+     "p": "Então",
+     "inicio": 109.11,
+     "fim": 109.45
+    },
+    {
+     "p": "pensa",
+     "inicio": 109.5,
+     "fim": 109.83
+    },
+    {
+     "p": "com",
+     "inicio": 109.88,
+     "fim": 110.22
+    },
+    {
+     "p": "calma,",
+     "inicio": 110.27,
+     "fim": 110.6
+    },
+    {
+     "p": "conversa",
+     "inicio": 110.65,
+     "fim": 110.99
+    },
+    {
+     "p": "com",
+     "inicio": 111.04,
+     "fim": 111.37
+    },
+    {
+     "p": "ela",
+     "inicio": 111.42,
+     "fim": 111.76
+    },
+    {
+     "p": "e",
+     "inicio": 111.81,
+     "fim": 112.14
+    },
+    {
+     "p": "qualquer",
+     "inicio": 112.19,
+     "fim": 112.53
+    },
+    {
+     "p": "coisa",
+     "inicio": 112.58,
+     "fim": 112.91
+    },
+    {
+     "p": "me",
+     "inicio": 112.96,
+     "fim": 113.3
+    },
+    {
+     "p": "chama",
+     "inicio": 113.35,
+     "fim": 113.68
+    },
+    {
+     "p": "no",
+     "inicio": 113.73,
+     "fim": 114.06
+    },
+    {
+     "p": "WhatsApp.",
+     "inicio": 114.11,
+     "fim": 114.45
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "inicio": 115.1,
+   "fim": 116.25,
+   "falante": "CLIENTE",
+   "texto": "Combinado, Marina. Obrigado.",
+   "palavras": [
+    {
+     "p": "Combinado,",
+     "inicio": 115.1,
+     "fim": 115.43
+    },
+    {
+     "p": "Marina.",
+     "inicio": 115.48,
+     "fim": 115.82
+    },
+    {
+     "p": "Obrigado.",
+     "inicio": 115.87,
+     "fim": 116.2
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "inicio": 116.85,
+   "fim": 119.93,
+   "falante": "ALUNO",
+   "texto": "Eu que agradeço, Carlos. Boa semana pra você.",
+   "palavras": [
+    {
+     "p": "Eu",
+     "inicio": 116.85,
+     "fim": 117.18
+    },
+    {
+     "p": "que",
+     "inicio": 117.23,
+     "fim": 117.57
+    },
+    {
+     "p": "agradeço,",
+     "inicio": 117.62,
+     "fim": 117.95
+    },
+    {
+     "p": "Carlos.",
+     "inicio": 118.0,
+     "fim": 118.34
+    },
+    {
+     "p": "Boa",
+     "inicio": 118.39,
+     "fim": 118.72
+    },
+    {
+     "p": "semana",
+     "inicio": 118.77,
+     "fim": 119.11
+    },
+    {
+     "p": "pra",
+     "inicio": 119.16,
+     "fim": 119.49
+    },
+    {
+     "p": "você.",
+     "inicio": 119.54,
+     "fim": 119.88
+    }
+   ]
+  }
+ ]
+}

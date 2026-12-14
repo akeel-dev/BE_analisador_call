@@ -1,0 +1,495 @@
+{
+  "name": "Call Review [TESTE]",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "call-review-teste",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "name": "Nova call",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "c0ffee00-0000-4000-8000-0000ca11e5e1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "url": "={{ $('Nova call').first().json.body.api_url }}/api/calls/{{ $('Nova call').first().json.body.call_id }}/etapas/transcrever?aguardar=false",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "name": "Transcrever: iniciar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "fZ2uC5eiHUbkAzP6",
+          "name": "Call Review API [TESTE]"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resume": "timeInterval",
+        "amount": 15,
+        "unit": "seconds"
+      },
+      "name": "Transcrever: esperar",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        460,
+        0
+      ],
+      "webhookId": "c0ffee00-0000-4000-8000-000000000000"
+    },
+    {
+      "parameters": {
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "url": "={{ $('Nova call').first().json.body.api_url }}/api/calls/{{ $('Nova call').first().json.body.call_id }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "name": "Transcrever: consultar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        680,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "fZ2uC5eiHUbkAzP6",
+          "name": "Call Review API [TESTE]"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "expression",
+        "numberOutputs": 3,
+        "output": "={{ $json.status === 'transcrita' ? 0 : ($json.status === 'erro' ? 1 : 2) }}"
+      },
+      "name": "Transcrever: terminou?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        900,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "errorMessage": "={{ 'Etapa transcrever falhou: ' + $json.erro }}"
+      },
+      "name": "Transcrever: falhou",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        1120,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "url": "={{ $('Nova call').first().json.body.api_url }}/api/calls/{{ $('Nova call').first().json.body.call_id }}/etapas/avaliar?aguardar=false",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "name": "Avaliar: iniciar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1340,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "fZ2uC5eiHUbkAzP6",
+          "name": "Call Review API [TESTE]"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resume": "timeInterval",
+        "amount": 15,
+        "unit": "seconds"
+      },
+      "name": "Avaliar: esperar",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1560,
+        0
+      ],
+      "webhookId": "c0ffee00-0000-4000-8000-000000000001"
+    },
+    {
+      "parameters": {
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "url": "={{ $('Nova call').first().json.body.api_url }}/api/calls/{{ $('Nova call').first().json.body.call_id }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "name": "Avaliar: consultar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1780,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "fZ2uC5eiHUbkAzP6",
+          "name": "Call Review API [TESTE]"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "expression",
+        "numberOutputs": 3,
+        "output": "={{ $json.status === 'avaliada' ? 0 : ($json.status === 'erro' ? 1 : 2) }}"
+      },
+      "name": "Avaliar: terminou?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        2000,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "errorMessage": "={{ 'Etapa avaliar falhou: ' + $json.erro }}"
+      },
+      "name": "Avaliar: falhou",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        2220,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "url": "={{ $('Nova call').first().json.body.api_url }}/api/calls/{{ $('Nova call').first().json.body.call_id }}/etapas/montar?aguardar=false",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "name": "Montar vídeo: iniciar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2440,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "fZ2uC5eiHUbkAzP6",
+          "name": "Call Review API [TESTE]"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resume": "timeInterval",
+        "amount": 15,
+        "unit": "seconds"
+      },
+      "name": "Montar vídeo: esperar",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2660,
+        0
+      ],
+      "webhookId": "c0ffee00-0000-4000-8000-000000000002"
+    },
+    {
+      "parameters": {
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "url": "={{ $('Nova call').first().json.body.api_url }}/api/calls/{{ $('Nova call').first().json.body.call_id }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "name": "Montar vídeo: consultar",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2880,
+        0
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "fZ2uC5eiHUbkAzP6",
+          "name": "Call Review API [TESTE]"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "expression",
+        "numberOutputs": 3,
+        "output": "={{ $json.status === 'pronta' ? 0 : ($json.status === 'erro' ? 1 : 2) }}"
+      },
+      "name": "Montar vídeo: terminou?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        3100,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "errorMessage": "={{ 'Etapa montar falhou: ' + $json.erro }}"
+      },
+      "name": "Montar vídeo: falhou",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        3320,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.slack.com/services/TROQUE/PELO/SEU-WEBHOOK",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: `Nova call de ${$json.aluno} pronta para revisão: ${$json.desvios} desvio(s) apontado(s).` }) }}",
+        "options": {}
+      },
+      "name": "Avisar mentor (Slack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3540,
+        0
+      ],
+      "disabled": true,
+      "notes": "Troque a URL pelo webhook do Slack (ou troque o nó por WhatsApp/e-mail) e ative."
+    }
+  ],
+  "connections": {
+    "Nova call": {
+      "main": [
+        [
+          {
+            "node": "Transcrever: iniciar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcrever: iniciar": {
+      "main": [
+        [
+          {
+            "node": "Transcrever: esperar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcrever: esperar": {
+      "main": [
+        [
+          {
+            "node": "Transcrever: consultar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcrever: consultar": {
+      "main": [
+        [
+          {
+            "node": "Transcrever: terminou?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Transcrever: terminou?": {
+      "main": [
+        [
+          {
+            "node": "Avaliar: iniciar",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Transcrever: falhou",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Transcrever: esperar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Avaliar: iniciar": {
+      "main": [
+        [
+          {
+            "node": "Avaliar: esperar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Avaliar: esperar": {
+      "main": [
+        [
+          {
+            "node": "Avaliar: consultar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Avaliar: consultar": {
+      "main": [
+        [
+          {
+            "node": "Avaliar: terminou?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Avaliar: terminou?": {
+      "main": [
+        [
+          {
+            "node": "Montar vídeo: iniciar",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Avaliar: falhou",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Avaliar: esperar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar vídeo: iniciar": {
+      "main": [
+        [
+          {
+            "node": "Montar vídeo: esperar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar vídeo: esperar": {
+      "main": [
+        [
+          {
+            "node": "Montar vídeo: consultar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar vídeo: consultar": {
+      "main": [
+        [
+          {
+            "node": "Montar vídeo: terminou?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Montar vídeo: terminou?": {
+      "main": [
+        [
+          {
+            "node": "Avisar mentor (Slack)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Montar vídeo: falhou",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Montar vídeo: esperar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "executionTimeout": 7200
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": "Call Review",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "call-review",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0001",
+      "name": "Nova call",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "webhookId": "5d2f8e2c-7f4a-4d65-9a1c-call-review-01"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Nova call').item.json.body.api_url }}/api/calls/{{ $('Nova call').item.json.body.call_id }}/etapas/transcrever",
+        "options": { "timeout": 3600000 }
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0002",
+      "name": "Transcrever",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [240, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Nova call').item.json.body.api_url }}/api/calls/{{ $('Nova call').item.json.body.call_id }}/etapas/avaliar",
+        "options": { "timeout": 900000 }
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0003",
+      "name": "Avaliar com a rubrica",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Nova call').item.json.body.api_url }}/api/calls/{{ $('Nova call').item.json.body.call_id }}/etapas/montar",
+        "options": { "timeout": 1800000 }
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0004",
+      "name": "Montar vídeo resumido",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [720, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.slack.com/services/TROQUE/PELO/SEU-WEBHOOK",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: `Nova call de ${$json.aluno} pronta para revisão: ${$json.desvios} desvio(s) apontado(s). ${$json.mentor_url}` }) }}",
+        "options": {}
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0005",
+      "name": "Avisar mentor (Slack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [960, 0],
+      "disabled": true,
+      "notes": "Troque a URL pelo webhook do Slack (ou troque o nó por WhatsApp/e-mail) e ative."
+    },
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "cronExpression", "expression": "0 8 1 * *" }] }
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0006",
+      "name": "Todo dia 1, 8h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 300]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "api_url", "value": "http://host.docker.internal:8000", "type": "string" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0007",
+      "name": "Configuração",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Configuração').item.json.api_url }}/api/holdout/rodar",
+        "options": { "timeout": 3600000 }
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0008",
+      "name": "Reavaliar conjunto de teste",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.slack.com/services/TROQUE/PELO/SEU-WEBHOOK",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: `Qualidade da IA no conjunto de teste: cobertura ${Math.round(($json.cobertura ?? 0) * 100)}%, precisão ${Math.round(($json.precisao ?? 0) * 100)}% (${$json.vp} acertos, ${$json.fn} não vistos, ${$json.fp} alarmes falsos).` }) }}",
+        "options": {}
+      },
+      "id": "0b7a6a52-1f43-4a39-9d0e-2b6c1e7a0009",
+      "name": "Relatório mensal (Slack)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [720, 300],
+      "disabled": true,
+      "notes": "Troque a URL pelo webhook do Slack e ative."
+    }
+  ],
+  "connections": {
+    "Nova call": { "main": [[{ "node": "Transcrever", "type": "main", "index": 0 }]] },
+    "Transcrever": { "main": [[{ "node": "Avaliar com a rubrica", "type": "main", "index": 0 }]] },
+    "Avaliar com a rubrica": { "main": [[{ "node": "Montar vídeo resumido", "type": "main", "index": 0 }]] },
+    "Montar vídeo resumido": { "main": [[{ "node": "Avisar mentor (Slack)", "type": "main", "index": 0 }]] },
+    "Todo dia 1, 8h": { "main": [[{ "node": "Configuração", "type": "main", "index": 0 }]] },
+    "Configuração": { "main": [[{ "node": "Reavaliar conjunto de teste", "type": "main", "index": 0 }]] },
+    "Reavaliar conjunto de teste": { "main": [[{ "node": "Relatório mensal (Slack)", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "pinData": {}
+}
